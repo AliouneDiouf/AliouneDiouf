@@ -24,11 +24,23 @@ The goal is to bring agents to the systems I already know: lab instruments,
 vision pipelines and the data they produce.
 Progress, labs and notes: **[agentic-ai-learning](https://github.com/AliouneDiouf/agentic-ai-learning)**
 
+### Featured: AQUANT — automated rotifer counter
+
+<a href="https://github.com/AliouneDiouf/aquant-rotifer-counter">
+  <img src="https://raw.githubusercontent.com/AliouneDiouf/aquant-rotifer-counter/main/media/demo_aquant.gif" alt="AQUANT counting rotifers" width="640">
+</a>
+
+Benchtop instrument I designed end to end that replaces manual microscope counting of rotifers,
+the live feed of zebrafish larvae. A stepper motor turns the sample disc under a camera with motorised
+autofocus; an **RF-DETR / YOLOX** detector quantised to **int8** runs on a **Raspberry Pi 5**
+(ONNX Runtime) and tells egg-bearing from non-egg-bearing rotifers (**97.6 % mAP**).
+The device gives the concentration per mL, the egg-bearing ratio and the tank total through an
+offline touch-screen app (Flask, SQLite, Chart.js). Commercialised by [Planktovie](https://www.planktovie.biz/shop/aquant).
+→ **[Project page, photos and demo](https://github.com/AliouneDiouf/aquant-rotifer-counter)** (code and models are proprietary)
+
 ### Selected work
 
-- **[AQUANT](https://www.planktovie.biz/shop/aquant)** — automated rotifer counter I designed end to end.
-  YOLOX-M quantised to int8 on a Raspberry Pi 5, **97.6 % mAP**, real-time inference.
-  Now sold by Planktovie.
+- **[AQUANT](https://github.com/AliouneDiouf/aquant-rotifer-counter)** — automated rotifer counter (above).
 - **[Automated microinjection of zebrafish embryos](https://github.com/AliouneDiouf/AutomatedInjectionOfZebrafishEmbryos)** —
   vision-guided robot that targets viable embryos, detects contact from the image and injects them.
 - **[On-chip sorting of zebrafish embryos](https://github.com/AliouneDiouf/On_Chip_Sorting_Zebrafish_Embryos)** —
@@ -39,7 +51,9 @@ Progress, labs and notes: **[agentic-ai-learning](https://github.com/AliouneDiou
 ### Tech
 
 `Python` `PyTorch` `ONNX Runtime` `TensorFlow Lite` `OpenCV` `C/C++`
-`Flask` `PyQt5` `SQLite` `Raspberry Pi` `ESP32` `Arduino` `Linux` `Git`
+`Flask` `PyQt5` `SQLite` `Chart.js` `Raspberry Pi` `ESP32` `Arduino` `Linux` `Git`
+
+**Vision models** · `RF-DETR` `YOLOX` `YOLOv8/v11` · int8 quantisation · Roboflow
 
 **Agentic AI** · `OpenAI API` `OpenAI Agents SDK` `LangGraph` `CrewAI` `MCP`
 
