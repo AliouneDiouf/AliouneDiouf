@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alioune-badara-diouf-019036120"><img src="https://img.shields.io/badge/LinkedIn-Alioune%20Badara%20Diouf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:badaradiouf101@gmail.com"><img src="https://img.shields.io/badge/Email-badaradiouf101-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open%20to-new%20opportunities-2DD4BF?style=for-the-badge" alt="Open to new opportunities">
+  
 </p>
 
 I build **vision systems that have to work outside the lab**: deep-learning models trained,
