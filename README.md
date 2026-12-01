@@ -22,6 +22,26 @@ real data from instruments and vision pipelines.
 
 ---
 
+## ⭐ Featured — EggSight, my vision model driven by an agent
+
+<table>
+  <tr>
+    <td width="58%">
+      <a href="https://github.com/AliouneDiouf/eggsight"><img src="https://raw.githubusercontent.com/AliouneDiouf/eggsight/main/docs/media/demo.gif" alt="EggSight analysing a batch of zebrafish eggs" width="100%"></a>
+    </td>
+    <td width="42%">
+      My YOLO11 model connected to a <b>LangGraph</b> agent that counts live and dead
+      zebrafish eggs, batch by batch.<br><br>
+      ⚡ A batch analysed in <b>under 15 s</b> instead of 20–30 min by hand<br>
+      🙋 Pauses for <b>human review</b> of the doubtful images only<br>
+      📈 History and comparisons between batches in <b>under 10 s</b><br>
+      🧪 <b>Used by the lab team</b><br><br>
+      <code>LangGraph</code> <code>YOLO11</code> <code>Streamlit</code> <code>SQLite</code><br>
+      <b><a href="https://github.com/AliouneDiouf/eggsight">→ See the project</a></b>
+    </td>
+  </tr>
+</table>
+
 ## ⭐ Featured — AQUANT, automated rotifer counter
 
 <table>
@@ -82,25 +102,6 @@ real data from instruments and vision pipelines.
 ## 🤖 Now: agentic AI
 
 Building LLM agents end to end — tool use, retrieval, guardrails, evaluation and deployment.
-
-<table>
-  <tr>
-    <td width="58%">
-      <a href="https://github.com/AliouneDiouf/eggsight"><img src="https://raw.githubusercontent.com/AliouneDiouf/eggsight/main/docs/media/demo.gif" alt="EggSight analysing a batch of zebrafish eggs" width="100%"></a>
-    </td>
-    <td width="42%">
-      <h4><a href="https://github.com/AliouneDiouf/eggsight">EggSight — vision meets agents</a></h4>
-      My YOLO11 model connected to a <b>LangGraph</b> agent that counts live and dead
-      zebrafish eggs, batch by batch.<br><br>
-      ⚡ A batch analysed in <b>under 15 s</b> instead of 20–30 min by hand<br>
-      🙋 Pauses for <b>human review</b> of the doubtful images only<br>
-      📈 History and comparisons between batches in <b>under 10 s</b><br>
-      🧪 <b>Used by the lab team</b><br><br>
-      <code>LangGraph</code> <code>YOLO11</code> <code>Streamlit</code> <code>SQLite</code><br>
-      <b><a href="https://github.com/AliouneDiouf/eggsight">→ See the project</a></b>
-    </td>
-  </tr>
-</table>
 
 | Project | Highlight |
 |---|---|
