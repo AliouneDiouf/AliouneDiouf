@@ -29,7 +29,7 @@
   <!-- Texte -->
   <text x="60" y="112" class="name">Alioune Badara Diouf</text>
   <text x="60" y="152" class="role">R&amp;D Engineer · Computer Vision · Embedded AI · Agentic AI</text>
-  <text x="60" y="186" class="meta">PhD in Robotics · ISIR, Sorbonne University · Paris</text>
+  <text x="60" y="186" class="meta">PhD in Robotics. ISIR, AI Engineer at Sorbonne University · Paris</text>
 
   <g transform="translate(60 214)">
     <rect width="168" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#7dd3fc" stroke-opacity="0.5"/>
