@@ -147,9 +147,26 @@ Building LLM agents end to end — tool use, retrieval, guardrails, evaluation a
 
 ## 📄 Research
 
-**5 peer-reviewed publications** in robotics and lab automation, including the
-**Best Student Paper Award at IEEE MARSS 2023** and articles in *Scientific Reports* (2025) and
-*Aquacultural Engineering*. PhD in Robotics (Sorbonne University · Università di Brescia · CNR Milano).
+<table>
+  <tr>
+    <td width="36%" align="center" valign="top">
+      <img src="assets/marss2023_award.jpg" alt="Best Student Paper Award, IEEE MARSS 2023" width="100%"><br>
+      <sub><b>Best Student Paper Award</b><br>IEEE MARSS 2023, Abu Dhabi</sub>
+    </td>
+    <td width="64%" valign="top">
+      <b>PhD in Robotics</b> — <a href="https://iris.unibs.it/retrieve/152c712a-7b72-40e6-af7f-984e3eb792f4/Thesis_ABDIOUF%20%2814%29_compressed.pdf"><i>Robotic manipulation and characterization of biological micro-samples</i></a><br>
+      Sorbonne University · Università di Brescia · CNR Milano<br><br>
+      <b>Publications</b>
+      <ul>
+        <li><b>A. Diouf</b> et al., <a href="https://doi.org/10.1038/s41598-025-17946-7"><i>Combining deep learning and microfluidics for fast and noninvasive sorting of zebrafish embryo</i></a>, <b>Scientific Reports</b> 15, 37778, 2025.</li>
+        <li><b>A. Diouf</b> et al., <a href="https://hal.sorbonne-universite.fr/hal-05380414"><i>Rotiferometer – an automated system for quantification of rotifer cultures</i></a>, <b>Aquacultural Engineering</b>, 102662, 2025.</li>
+        <li><b>A. Diouf</b> et al., <a href="https://doi.org/10.1007/s12213-024-00167-y"><i>Robotic sorting of zebrafish embryos</i></a>, <b>Journal of Micro and Bio Robotics</b> 20, 2024.</li>
+        <li><b>A. Diouf</b> et al., <a href="https://hal.sorbonne-universite.fr/hal-04228447"><i>Automatic sorting of zebrafish embryos using deep learning</i></a>, <b>IEEE MARSS 2023</b> — 🏆 Best Student Paper Award.</li>
+        <li>A. Hammoud, <b>A. Diouf</b>, V. Perdereau, <a href="https://hal.science/hal-03545898"><i>A robotic in-hand manipulation dictionary based on human data</i></a>, <b>IEEE ICAR 2021</b>, pp. 961–967.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
