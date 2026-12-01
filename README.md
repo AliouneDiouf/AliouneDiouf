@@ -1,63 +1,139 @@
-# Alioune Badara Diouf
+<img src="assets/header.svg" alt="Alioune Badara Diouf — R&D Engineer, Computer Vision, Embedded AI and Agentic AI" width="100%">
 
-**R&D Engineer — Computer Vision, Embedded AI & Robotics**
-PhD in Robotics · ISIR (UMR 7222), Sorbonne University — Paris, France
+<p align="center">
+  <a href="https://www.linkedin.com/in/alioune-badara-diouf-019036120"><img src="https://img.shields.io/badge/LinkedIn-Alioune%20Badara%20Diouf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:badaradiouf101@gmail.com"><img src="https://img.shields.io/badge/Email-badaradiouf101-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open%20to-new%20opportunities-2DD4BF?style=for-the-badge" alt="Open to new opportunities">
+</p>
 
-I build vision systems that have to work outside the lab: deep learning models trained,
+I build **vision systems that have to work outside the lab**: deep-learning models trained,
 quantised and deployed on constrained hardware, inside instruments that ship to real users.
-I am now extending that work to **agentic AI** — LLM-driven systems that plan, call tools
-and act on real data.
+I am now bringing **agentic AI** to that world — LLM systems that plan, call tools and act on
+real data from instruments and vision pipelines.
 
-### What I work on
+<table align="center">
+  <tr>
+    <td align="center" width="25%"><h3>5</h3>peer-reviewed publications</td>
+    <td align="center" width="25%"><h3>🏆</h3>Best Student Paper<br>IEEE MARSS 2023</td>
+    <td align="center" width="25%"><h3>97.6 %</h3>mAP of an int8 model<br>running on a Raspberry Pi 5</td>
+    <td align="center" width="25%"><h3>1</h3>instrument designed end to end<br>and brought to market</td>
+  </tr>
+</table>
 
-- **Detection & classification** on highly variable biological samples — YOLOX, RF-DETR, YOLOv8/v11
-- **Embedded inference** — int8 post-training quantisation, ONNX Runtime, TFLite, Edge Impulse, ARM targets
-- **From model to product** — acquisition, annotation, training, evaluation, deployment, commissioning
+---
 
-### Currently: agentic AI
+## ⭐ Featured — AQUANT, automated rotifer counter
 
-Building LLM agents end to end — tool use, multi-agent orchestration, guardrails,
-evaluation and deployment — with the **OpenAI Agents SDK**, **LangGraph**, **CrewAI**
-and the **Model Context Protocol (MCP)**.
+<table>
+  <tr>
+    <td width="58%">
+      <a href="https://github.com/AliouneDiouf/aquant-rotifer-counter"><img src="https://raw.githubusercontent.com/AliouneDiouf/aquant-rotifer-counter/main/media/demo_aquant.gif" alt="AQUANT counting rotifers" width="100%"></a>
+    </td>
+    <td width="42%">
+      A benchtop instrument that replaces manual microscope counting of rotifers, the live
+      feed of zebrafish larvae.<br><br>
+      📷 Motorised scan with autofocus<br>
+      🧠 RF-DETR / YOLOX, <b>int8</b>, ONNX Runtime on <b>Raspberry Pi 5</b><br>
+      🎯 Egg-bearing vs non-egg-bearing, <b>97.6 % mAP</b><br>
+      📊 Concentration, tank total and history in an offline touch app<br><br>
+      Commercialised by <a href="https://www.planktovie.biz/shop/aquant">Planktovie</a>.<br>
+      <b><a href="https://github.com/AliouneDiouf/aquant-rotifer-counter">→ See the project</a></b>
+    </td>
+  </tr>
+</table>
 
-The goal is to bring agents to the systems I already know: lab instruments,
-vision pipelines and the data they produce.
-Progress, labs and notes: **[agentic-ai-learning](https://github.com/AliouneDiouf/agentic-ai-learning)**
+## 🔬 Projects
 
-### Featured: AQUANT — automated rotifer counter
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/AutomatedInjectionOfZebrafishEmbryos"><img src="assets/injection.gif" alt="Robotic microinjection" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/AutomatedInjectionOfZebrafishEmbryos">Robotic microinjection of zebrafish embryos</a></h4>
+      Vision-guided robot that picks the viable embryos, aligns the micropipette, detects
+      contact from the image and injects — one embryo after another.<br>
+      <code>YOLO segmentation</code> <code>tracking</code> <code>PyQt5</code> <code>Basler</code> <code>Arduino</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/On_Chip_Sorting_Zebrafish_Embryos"><img src="assets/sorting.gif" alt="On-chip sorting" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/On_Chip_Sorting_Zebrafish_Embryos">On-chip sorting of zebrafish embryos</a></h4>
+      Embryos flow through a microfluidic chip; a detector reads their stage in real time and
+      drives the pumps that route each one to its outlet.<br>
+      <code>YOLOv8</code> <code>OpenCV</code> <code>microfluidics</code> <code>Arduino</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/ask-the-docs"><img src="assets/askthedocs.gif" alt="AskTheDocs" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/ask-the-docs">AskTheDocs — chat with any documentation</a></h4>
+      An agent that indexes a documentation site from its <code>llms.txt</code> and answers with
+      cited sources. Tested live on the LangChain and Stripe docs.<br>
+      <code>LangChain</code> <code>RAG</code> <code>Pinecone</code> <code>OpenAI</code> <code>Streamlit</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/MyoCoach"><img src="assets/myocoach.gif" alt="MyoCoach" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/MyoCoach">MyoCoach — EMG training for amputees</a></h4>
+      Open-source device that helps upper-limb amputees train their muscles before a
+      myoelectric prosthesis, with games driven by muscle activity.<br>
+      <code>EMG</code> <code>Arduino</code> <code>Raspberry Pi</code> <code>Flask</code>
+    </td>
+  </tr>
+</table>
 
-<a href="https://github.com/AliouneDiouf/aquant-rotifer-counter">
-  <img src="https://raw.githubusercontent.com/AliouneDiouf/aquant-rotifer-counter/main/media/demo_aquant.gif" alt="AQUANT counting rotifers" width="640">
-</a>
+## 🤖 Now: agentic AI
 
-Benchtop instrument I designed end to end that replaces manual microscope counting of rotifers,
-the live feed of zebrafish larvae. A stepper motor turns the sample disc under a camera with motorised
-autofocus; an **RF-DETR / YOLOX** detector quantised to **int8** runs on a **Raspberry Pi 5**
-(ONNX Runtime) and tells egg-bearing from non-egg-bearing rotifers (**97.6 % mAP**).
-The device gives the concentration per mL, the egg-bearing ratio and the tank total through an
-offline touch-screen app (Flask, SQLite, Chart.js). Commercialised by [Planktovie](https://www.planktovie.biz/shop/aquant).
-→ **[Project page, photos and demo](https://github.com/AliouneDiouf/aquant-rotifer-counter)** (code and models are proprietary)
+Building LLM agents end to end — tool use, retrieval, guardrails, evaluation and deployment.
 
-### Selected work
+| Project | Highlight |
+|---|---|
+| [AskTheDocs](https://github.com/AliouneDiouf/ask-the-docs) | Agent + retrieval tool, one namespace per site, prompt-injection guard |
+| [Civic Exam Assistant](https://github.com/AliouneDiouf/agentic-ai-learning/tree/main/projects/civic-exam-assistant) | **85.6 %** accuracy on 167 held-out exam questions, LLM-as-a-judge evaluation |
+| [Digital Twin](https://github.com/AliouneDiouf/digital-twin) | Agent that answers recruiters in my name, with tool calling and notifications |
+| [agentic-ai-learning](https://github.com/AliouneDiouf/agentic-ai-learning) | Courses, labs and progress: OpenAI Agents SDK, LangGraph, CrewAI, MCP |
 
-- **[AQUANT](https://github.com/AliouneDiouf/aquant-rotifer-counter)** — automated rotifer counter (above).
-- **[Automated microinjection of zebrafish embryos](https://github.com/AliouneDiouf/AutomatedInjectionOfZebrafishEmbryos)** —
-  vision-guided robot that targets viable embryos, detects contact from the image and injects them.
-- **[On-chip sorting of zebrafish embryos](https://github.com/AliouneDiouf/On_Chip_Sorting_Zebrafish_Embryos)** —
-  YOLO detection driving microfluidic pumps in real time. Part of my PhD.
-- **5 peer-reviewed publications**, including a Best Student Paper Award at IEEE MARSS 2023
-  and an article in *Scientific Reports* (2025).
+## 🛠️ Tech
 
-### Tech
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+  <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime">
+  <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite">
+  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV">
+  <img src="https://img.shields.io/badge/C%2FC%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C/C++">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/RF--DETR-1F2937?style=flat-square" alt="RF-DETR">
+  <img src="https://img.shields.io/badge/YOLOX%20%C2%B7%20YOLOv8%2Fv11-111F68?style=flat-square" alt="YOLO">
+  <img src="https://img.shields.io/badge/int8%20quantisation-0F766E?style=flat-square" alt="int8 quantisation">
+  <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logo=roboflow&logoColor=white" alt="Roboflow">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI">
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain">
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph">
+  <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" alt="CrewAI">
+  <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP">
+  <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32">
+  <img src="https://img.shields.io/badge/Arduino-00878F?style=flat-square&logo=arduino&logoColor=white" alt="Arduino">
+  <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/PyQt5-41CD52?style=flat-square&logo=qt&logoColor=white" alt="PyQt5">
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+</p>
 
-`Python` `PyTorch` `ONNX Runtime` `TensorFlow Lite` `OpenCV` `C/C++`
-`Flask` `PyQt5` `SQLite` `Chart.js` `Raspberry Pi` `ESP32` `Arduino` `Linux` `Git`
+## 📄 Research
 
-**Vision models** · `RF-DETR` `YOLOX` `YOLOv8/v11` · int8 quantisation · Roboflow
+**5 peer-reviewed publications** in robotics and lab automation, including the
+**Best Student Paper Award at IEEE MARSS 2023** and articles in *Scientific Reports* (2025) and
+*Aquacultural Engineering*. PhD in Robotics (Sorbonne University · Università di Brescia · CNR Milano).
 
-**Agentic AI** · `OpenAI API` `OpenAI Agents SDK` `LangGraph` `CrewAI` `MCP`
+---
 
-### Reach me
-
-[badaradiouf101@gmail.com](mailto:badaradiouf101@gmail.com) ·
-[LinkedIn](https://www.linkedin.com/in/alioune-badara-diouf-019036120)
+<p align="center">
+  Let's talk about vision on devices, lab automation or agents ·
+  <a href="https://www.linkedin.com/in/alioune-badara-diouf-019036120">LinkedIn</a> ·
+  <a href="mailto:badaradiouf101@gmail.com">badaradiouf101@gmail.com</a>
+</p>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Alioune Badara Diouf — Computer Vision, Embedded AI and Agentic AI">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1b33"/>
+      <stop offset="0.55" stop-color="#0f2f4f"/>
+      <stop offset="1" stop-color="#0d4f5c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.82" cy="0.45" r="0.45">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+    <clipPath id="field"><rect x="760" y="40" width="390" height="220" rx="14"/></clipPath>
+    <style>
+      .name { font: 700 50px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #ffffff; letter-spacing: 0.5px; }
+      .role { font: 500 22px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #7dd3fc; }
+      .meta { font: 400 17px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #cbd5e1; }
+      .chip { font: 600 14px 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; fill: #e2e8f0; }
+      .tag  { font: 700 11px 'Consolas', 'Menlo', monospace; fill: #0b1b33; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#grid)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+
+  <!-- Texte -->
+  <text x="60" y="112" class="name">Alioune Badara Diouf</text>
+  <text x="60" y="152" class="role">R&amp;D Engineer · Computer Vision · Embedded AI · Agentic AI</text>
+  <text x="60" y="186" class="meta">PhD in Robotics · ISIR, Sorbonne University · Paris</text>
+
+  <g transform="translate(60 214)">
+    <rect width="168" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#7dd3fc" stroke-opacity="0.5"/>
+    <text x="84" y="21" text-anchor="middle" class="chip">Models on devices</text>
+    <rect x="180" width="186" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="273" y="21" text-anchor="middle" class="chip">1 product on the market</text>
+    <rect x="378" width="196" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <text x="476" y="21" text-anchor="middle" class="chip">Best Student Paper 2023</text>
+  </g>
+
+  <!-- Champ de vision : des cellules, un cadre de détection qui les parcourt -->
+  <g clip-path="url(#field)">
+    <rect x="760" y="40" width="390" height="220" fill="#020617" fill-opacity="0.45"/>
+    <g fill="#5eead4" fill-opacity="0.85">
+      <circle cx="815" cy="95" r="11"><animate attributeName="cy" values="95;99;95" dur="5s" repeatCount="indefinite"/></circle>
+      <circle cx="905" cy="170" r="14"/>
+      <circle cx="1010" cy="90" r="10"><animate attributeName="cx" values="1010;1015;1010" dur="6s" repeatCount="indefinite"/></circle>
+      <circle cx="1090" cy="200" r="12"/>
+      <circle cx="850" cy="225" r="9"/>
+      <circle cx="1060" cy="135" r="8" fill="#fda4af"/>
+      <circle cx="960" cy="230" r="9" fill="#fda4af"/>
+    </g>
+    <g fill="#ffffff" fill-opacity="0.18">
+      <circle cx="880" cy="70" r="3"/><circle cx="1120" cy="80" r="2.5"/><circle cx="790" cy="160" r="2"/>
+      <circle cx="990" cy="160" r="2.5"/><circle cx="1130" cy="245" r="2"/>
+    </g>
+    <!-- ligne de balayage -->
+    <rect x="760" y="40" width="3" height="220" fill="#7dd3fc" fill-opacity="0.55">
+      <animate attributeName="x" values="760;1147;760" dur="7s" repeatCount="indefinite"/>
+    </rect>
+    <!-- cadre de détection qui saute d'une cellule à l'autre -->
+    <g>
+      <rect width="44" height="44" rx="4" fill="none" stroke="#2dd4bf" stroke-width="2.5"/>
+      <rect y="-16" width="62" height="16" rx="3" fill="#2dd4bf"/>
+      <text x="5" y="-4" class="tag">G 0.97</text>
+      <animateTransform attributeName="transform" type="translate" dur="8s" repeatCount="indefinite"
+        values="793 73; 793 73; 883 148; 883 148; 988 68; 988 68; 1068 178; 1068 178; 793 73"
+        keyTimes="0; 0.2; 0.25; 0.45; 0.5; 0.7; 0.75; 0.95; 1"/>
+    </g>
+  </g>
+  <rect x="760" y="40" width="390" height="220" rx="14" fill="none" stroke="#7dd3fc" stroke-opacity="0.35"/>
+</svg>
