@@ -35,7 +35,7 @@ real data from instruments and vision pipelines.
       ⚡ A batch analysed in <b>under 15 s</b> instead of 20–30 min by hand<br>
       🙋 Pauses for <b>human review</b> of the doubtful images only<br>
       📈 History and comparisons between batches in <b>under 10 s</b><br>
-      🧪 <b>Used by the lab team</b><br><br>
+      🧪 <b>Used by the IPBS lab of Sorbonne University</b><br><br>
       <code>LangGraph</code> <code>YOLO11</code> <code>Streamlit</code> <code>SQLite</code><br>
       <b><a href="https://github.com/AliouneDiouf/eggsight">→ See the project</a></b>
     </td>
