@@ -3,13 +3,13 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/alioune-badara-diouf-019036120"><img src="https://img.shields.io/badge/LinkedIn-Alioune%20Badara%20Diouf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:badaradiouf101@gmail.com"><img src="https://img.shields.io/badge/Email-badaradiouf101-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  
+  <a href="https://aliounediouf.github.io/"><img src="https://img.shields.io/badge/Portfolio-aliounediouf.github.io-0F4C81?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
 
 I build **vision systems that have to work outside the lab**: deep-learning models trained,
 quantised and deployed on constrained hardware, inside instruments that ship to real users.
-I am now bringing **agentic AI** to that world — LLM systems that plan, call tools and act on
-real data from instruments and vision pipelines.
+And I build the **LLM agents that drive them** — planning, tool calls, guardrails and
+human-in-the-loop — one of which is in daily service in a biology lab.
 
 <table align="center">
   <tr>
@@ -35,7 +35,7 @@ real data from instruments and vision pipelines.
       ⚡ A batch analysed in <b>under 15 s</b> instead of 20–30 min by hand<br>
       🙋 Pauses for <b>human review</b> of the doubtful images only<br>
       📈 History and comparisons between batches in <b>under 10 s</b><br>
-      🧪 <b>Used by the IPBS lab of Sorbonne University</b><br><br>
+      🧪 <b>Used every day by the IBPS zebrafish facility, Sorbonne University</b><br><br>
       <code>LangGraph</code> <code>YOLO11</code> <code>Streamlit</code> <code>SQLite</code><br>
       <b><a href="https://github.com/AliouneDiouf/eggsight">→ See the project</a></b>
     </td>
@@ -97,6 +97,23 @@ real data from instruments and vision pipelines.
       <code>EMG</code> <code>Arduino</code> <code>Raspberry Pi</code> <code>Flask</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/drone-search-agent"><img src="assets/drone.gif" alt="Drone Search Agent following a person" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/drone-search-agent">Drone Search Agent — spot a person from the air, then follow them</a></h4>
+      A LangGraph agent turns a sentence into a mission: sweep a 40 m area, detect people,
+      project each detection onto the ground, follow the right one. Every limit — area,
+      duration, number of checks — is enforced by the code, not by the model.<br>
+      <code>LangGraph</code> <code>YOLO11</code> <code>Kalman</code> <code>PX4 / ROS 2</code> <code>Docker</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/Zebrametrique"><img src="assets/zebrametrics.gif" alt="Zebrametrics measuring a zebrafish" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/Zebrametrique">Zebrametrics — weigh and measure a fish in one key press</a></h4>
+      One key press records the weight and the image together; the software finds the body and
+      the fins, measures lengths and areas, and saves everything against the fish's ID.<br>
+      <code>RF-DETR</code> <code>SAM 2</code> <code>HX711</code> <code>PyQt5</code> <code>Arduino</code>
+    </td>
+  </tr>
 </table>
 
 ## 🤖 Now: agentic AI
@@ -106,8 +123,10 @@ Building LLM agents end to end — tool use, retrieval, guardrails, evaluation a
 | Project | Highlight |
 |---|---|
 | [EggSight](https://github.com/AliouneDiouf/eggsight) | LangGraph workflow with `interrupt()` for operator review, checkpointer, SQLite history, history tools |
+| [Drone Search Agent](https://github.com/AliouneDiouf/drone-search-agent) | Seven-node LangGraph with loops, Pydantic structured outputs, hard limits enforced in code, operator asked when a photo is unclear |
 | [AskTheDocs](https://github.com/AliouneDiouf/ask-the-docs) | Agent + retrieval tool, one namespace per site, prompt-injection guard |
 | [Civic Exam Assistant](https://github.com/AliouneDiouf/agentic-ai-learning/tree/main/projects/civic-exam-assistant) | **85.6 %** accuracy on 167 held-out exam questions, LLM-as-a-judge evaluation |
+| [AI Act RAG](https://github.com/AliouneDiouf/agentic-ai-learning/tree/main/projects/ai-act-rag) | Questions on the EU AI Act answered with the page numbers they come from |
 | [Digital Twin](https://github.com/AliouneDiouf/digital-twin) | Agent that answers recruiters in my name, with tool calling and notifications |
 | [agentic-ai-learning](https://github.com/AliouneDiouf/agentic-ai-learning) | Courses, labs and progress: OpenAI Agents SDK, LangGraph, CrewAI, MCP |
 
@@ -134,6 +153,13 @@ Building LLM agents end to end — tool use, retrieval, guardrails, evaluation a
   <img src="https://img.shields.io/badge/CrewAI-FF5A50?style=flat-square" alt="CrewAI">
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square" alt="MCP">
   <img src="https://img.shields.io/badge/Pinecone-000000?style=flat-square" alt="Pinecone">
+  <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama">
+</p>
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
+  <img src="https://img.shields.io/badge/PX4-03C7FC?style=flat-square" alt="PX4">
+  <img src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square" alt="Gazebo">
 </p>
 <p>
   <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=flat-square&logo=raspberrypi&logoColor=white" alt="Raspberry Pi">
