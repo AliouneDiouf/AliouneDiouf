@@ -62,6 +62,30 @@ human-in-the-loop — one of which is in daily service in a biology lab.
   </tr>
 </table>
 
+## 🚗 Perception and tracking
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/camera-lidar-fusion"><img src="assets/fusion.gif" alt="A cyclist followed by a camera and a lidar, while the lidar is switched off" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/camera-lidar-fusion">Camera and lidar fusion: keeps tracking when a sensor fails</a></h4>
+      One extended Kalman filter per object, corrected in turn by a camera and a lidar, on real
+      KITTI recordings. On the drive kept for the final test: <b>0.58 m</b> median error, against
+      1.40 m with the camera alone.<br>
+      <code>EKF</code> <code>lidar</code> <code>YOLO11</code> <code>KITTI</code> <code>GPS / IMU</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/multi-person-tracking"><img src="assets/tracking.gif" alt="People tracked in a street at night by a moving camera" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/multi-person-tracking">Multi-person tracking: people keep their number when hidden</a></h4>
+      Tracker written from scratch, with camera motion correction. On the MOT17 training videos:
+      <b>296</b> identity switches, against 635 for ByteTrack with its default settings, from the
+      same detections.<br>
+      <code>Kalman</code> <code>Hungarian algorithm</code> <code>optical flow</code> <code>YOLO11</code> <code>MOT17</code>
+    </td>
+  </tr>
+</table>
+<p align="right"><sub>Footage: <a href="https://www.cvlibs.net/datasets/kitti/">KITTI</a> and <a href="https://motchallenge.net/data/MOT17/">MOT17</a>, CC BY-NC-SA 3.0</sub></p>
+
 ## 🔬 Projects
 
 <table>
@@ -158,6 +182,8 @@ Building LLM agents end to end — tool use, retrieval, guardrails, evaluation a
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
+  <img src="https://img.shields.io/badge/Kalman%20%2F%20EKF-1F4FFF?style=flat-square" alt="Kalman filter and EKF">
+  <img src="https://img.shields.io/badge/Camera%20%2B%20lidar%20fusion-1F4FFF?style=flat-square" alt="Camera and lidar fusion">
   <img src="https://img.shields.io/badge/PX4-03C7FC?style=flat-square" alt="PX4">
   <img src="https://img.shields.io/badge/Gazebo-F58113?style=flat-square" alt="Gazebo">
 </p>
@@ -197,7 +223,7 @@ Building LLM agents end to end — tool use, retrieval, guardrails, evaluation a
 ---
 
 <p align="center">
-  Let's talk about vision on devices, lab automation or agents ·
+  Let's talk about perception, vision on devices, lab automation or agents ·
   <a href="https://www.linkedin.com/in/alioune-badara-diouf-019036120">LinkedIn</a> ·
   <a href="mailto:badaradiouf101@gmail.com">badaradiouf101@gmail.com</a>
 </p>
