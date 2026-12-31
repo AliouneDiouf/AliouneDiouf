@@ -62,7 +62,22 @@ human-in-the-loop — one of which is in daily service in a biology lab.
   </tr>
 </table>
 
-## 🚗 Perception and tracking
+## 🚗 Robotics and perception
+
+<table>
+  <tr>
+    <td width="58%">
+      <a href="https://github.com/AliouneDiouf/robot-explorer"><img src="assets/explorer.webp" alt="A robot explores a building alone while its map appears" width="100%"></a>
+    </td>
+    <td width="42%" valign="top">
+      <h4><a href="https://github.com/AliouneDiouf/robot-explorer">Robot Explorer: maps an unknown building, then comes back</a></h4>
+      In simulation, the robot draws its map with a lidar, chooses alone where to go next, and
+      returns to its starting point. In its last three full runs, in two buildings: <b>98 to
+      99.9 %</b> of the space seen, and back to the start every time.<br><br>
+      <code>ROS 2</code> <code>SLAM</code> <code>Nav2</code> <code>frontier exploration</code> <code>Gazebo</code> <code>Docker</code>
+    </td>
+  </tr>
+</table>
 
 <table>
   <tr>
@@ -182,6 +197,7 @@ Building LLM agents end to end — tool use, retrieval, guardrails, evaluation a
 <p>
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/ROS%202-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
+  <img src="https://img.shields.io/badge/SLAM%20%2B%20Nav2-22314E?style=flat-square" alt="SLAM and Nav2">
   <img src="https://img.shields.io/badge/Kalman%20%2F%20EKF-1F4FFF?style=flat-square" alt="Kalman filter and EKF">
   <img src="https://img.shields.io/badge/Camera%20%2B%20lidar%20fusion-1F4FFF?style=flat-square" alt="Camera and lidar fusion">
   <img src="https://img.shields.io/badge/PX4-03C7FC?style=flat-square" alt="PX4">
