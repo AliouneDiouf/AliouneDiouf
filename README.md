@@ -28,14 +28,18 @@ human review, one of which is in daily service in a biology lab.
 <table>
   <tr>
     <td width="58%">
-      <a href="https://github.com/AliouneDiouf/robot-explorer"><img src="assets/explorer.webp" alt="A robot explores a building alone while its map appears" width="100%"></a>
+      <a href="https://github.com/AliouneDiouf/home-robot-agent"><img src="assets/homerobot.gif" alt="A robot names the objects of a house and places them on its map" width="100%"></a>
     </td>
     <td width="42%" valign="top">
-      <h4><a href="https://github.com/AliouneDiouf/robot-explorer">Robot Explorer: maps an unknown building, then comes back</a></h4>
-      In simulation, the robot draws its map with a lidar, chooses alone where to go next, and
-      returns to its starting point. In its last three full runs, in two buildings: <b>98 to
-      99.9 %</b> of the space seen, and back to the start every time.<br><br>
-      <code>ROS 2</code> <code>SLAM</code> <code>Nav2</code> <code>frontier exploration</code> <code>Gazebo</code> <code>Docker</code>
+      <h4><a href="https://github.com/AliouneDiouf/home-robot-agent">Home Robot: learns a house, then you can ask it to go somewhere</a></h4>
+      The robot explores a home it has never seen, names what it finds without a fixed class list,
+      rebuilds each object from a depth camera and places it on its own map. It goes back to check
+      whatever it is unsure about.<br><br>
+      🏷️ <b>31 and 32 of 39 objects</b> correctly named, over two full visits<br>
+      📍 Placed to within <b>5 to 6 cm</b>, median position error <b>2 cm</b><br>
+      🙋 Ask it to go to the sofa and it asks which one<br>
+      📉 The wrong names are counted and reported too, 6 to 11 of them<br><br>
+      <code>YOLOE</code> <code>ONNX Runtime</code> <code>depth camera</code> <code>SLAM</code> <code>Nav2</code> <code>LangGraph</code>
     </td>
   </tr>
 </table>
@@ -43,13 +47,12 @@ human review, one of which is in daily service in a biology lab.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AliouneDiouf/home-robot-agent"><img src="assets/homerobot.gif" alt="A robot names the objects of a house and places them on its map" width="100%"></a>
-      <h4><a href="https://github.com/AliouneDiouf/home-robot-agent">Home Robot: learns a house, then you can ask it to go somewhere</a></h4>
-      It names what it sees without a fixed class list, rebuilds each object from a depth camera
-      and places it on its own map. Over two full visits: <b>31 and 32 of 39 objects</b> correctly
-      named, to within <b>5 to 6 cm</b>, and a median position error of <b>2 cm</b>. Ask it to go
-      to the sofa and it asks which one.<br>
-      <code>YOLOE</code> <code>ONNX Runtime</code> <code>depth camera</code> <code>Nav2</code> <code>LangGraph</code>
+      <a href="https://github.com/AliouneDiouf/robot-explorer"><img src="assets/explorer.webp" alt="A robot explores a building alone while its map appears" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/robot-explorer">Robot Explorer: maps an unknown building, then comes back</a></h4>
+      In simulation, the robot draws its map with a lidar, chooses alone where to go next, and
+      returns to its starting point. In its last three full runs, in two buildings: <b>98 to
+      99.9 %</b> of the space seen, and back to the start every time.<br>
+      <code>ROS 2</code> <code>SLAM</code> <code>Nav2</code> <code>frontier exploration</code> <code>Gazebo</code> <code>Docker</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AliouneDiouf/camera-lidar-fusion"><img src="assets/fusion.gif" alt="A cyclist followed by a camera and a lidar, while the lidar is switched off" width="100%"></a>
