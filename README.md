@@ -1,4 +1,4 @@
-<img src="assets/header.svg" alt="Alioune Badara Diouf — R&D Engineer, Computer Vision, Embedded AI and Agentic AI" width="100%">
+<img src="assets/header.svg" alt="Alioune Badara Diouf — Perception, Robotics, Computer Vision and Agentic AI" width="100%">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alioune-badara-diouf-019036120"><img src="https://img.shields.io/badge/LinkedIn-Alioune%20Badara%20Diouf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -6,61 +6,22 @@
   <a href="https://aliounediouf.github.io/"><img src="https://img.shields.io/badge/Portfolio-aliounediouf.github.io-0F4C81?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
 </p>
 
-I build **vision systems that have to work outside the lab**: deep-learning models trained,
-quantised and deployed on constrained hardware, inside instruments that ship to real users.
-And I build the **LLM agents that drive them** — planning, tool calls, guardrails and
-human-in-the-loop — one of which is in daily service in a biology lab.
+I build **perception that has to work outside the lab**: robots that map a place they have never
+seen and decide alone where to go next, sensor fusion that survives a failure, and deep-learning
+models trained, quantised and deployed on constrained hardware inside instruments that ship to real
+users. I also build the **LLM agents that drive them**, with planning, tool calls, guardrails and
+human review, one of which is in daily service in a biology lab.
 
 <table align="center">
   <tr>
     <td align="center" width="25%"><h3>5</h3>peer-reviewed publications</td>
     <td align="center" width="25%"><h3>🏆</h3>Best Student Paper<br>IEEE MARSS 2023</td>
-    <td align="center" width="25%"><h3>97.6 %</h3>mAP of an int8 model<br>running on a Raspberry Pi 5</td>
+    <td align="center" width="25%"><h3>6 cm</h3>median position error<br>of a robot mapping a building</td>
     <td align="center" width="25%"><h3>1</h3>instrument designed end to end<br>and brought to market</td>
   </tr>
 </table>
 
 ---
-
-## ⭐ Featured — EggSight, my vision model driven by an agent
-
-<table>
-  <tr>
-    <td width="58%">
-      <a href="https://github.com/AliouneDiouf/eggsight"><img src="https://raw.githubusercontent.com/AliouneDiouf/eggsight/main/docs/media/demo.gif" alt="EggSight analysing a batch of zebrafish eggs" width="100%"></a>
-    </td>
-    <td width="42%">
-      My YOLO11 model connected to a <b>LangGraph</b> agent that counts live and dead
-      zebrafish eggs, batch by batch.<br><br>
-      ⚡ A batch analysed in <b>under 15 s</b> instead of 20–30 min by hand<br>
-      🙋 Pauses for <b>human review</b> of the doubtful images only<br>
-      📈 History and comparisons between batches in <b>under 10 s</b><br>
-      🧪 <b>Used every day by the IBPS zebrafish facility, Sorbonne University</b><br><br>
-      <code>LangGraph</code> <code>YOLO11</code> <code>Streamlit</code> <code>SQLite</code><br>
-      <b><a href="https://github.com/AliouneDiouf/eggsight">→ See the project</a></b>
-    </td>
-  </tr>
-</table>
-
-## ⭐ Featured — AQUANT, automated rotifer counter
-
-<table>
-  <tr>
-    <td width="58%">
-      <a href="https://github.com/AliouneDiouf/aquant-rotifer-counter"><img src="https://raw.githubusercontent.com/AliouneDiouf/aquant-rotifer-counter/main/media/demo_aquant.gif" alt="AQUANT counting rotifers" width="100%"></a>
-    </td>
-    <td width="42%">
-      A benchtop instrument that replaces manual microscope counting of rotifers, the live
-      feed of zebrafish larvae.<br><br>
-      📷 Motorised scan with autofocus<br>
-      🧠 RF-DETR / YOLOX, <b>int8</b>, ONNX Runtime on <b>Raspberry Pi 5</b><br>
-      🎯 Egg-bearing vs non-egg-bearing, <b>97.6 % mAP</b><br>
-      📊 Concentration, tank total and history in an offline touch app<br><br>
-      Commercialised by <a href="https://www.planktovie.biz/shop/aquant">Planktovie</a>.<br>
-      <b><a href="https://github.com/AliouneDiouf/aquant-rotifer-counter">→ See the project</a></b>
-    </td>
-  </tr>
-</table>
 
 ## 🚗 Robotics and perception
 
@@ -82,6 +43,15 @@ human-in-the-loop — one of which is in daily service in a biology lab.
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/home-robot-agent"><img src="assets/homerobot.gif" alt="A robot names the objects of a house and places them on its map" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/home-robot-agent">Home Robot: learns a house, then you can ask it to go somewhere</a></h4>
+      It names what it sees without a fixed class list, rebuilds each object from a depth camera
+      and places it on its own map. Over two full visits: <b>31 and 32 of 39 objects</b> correctly
+      named, to within <b>5 to 6 cm</b>, and a median position error of <b>2 cm</b>. Ask it to go
+      to the sofa and it asks which one.<br>
+      <code>YOLOE</code> <code>ONNX Runtime</code> <code>depth camera</code> <code>Nav2</code> <code>LangGraph</code>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/AliouneDiouf/camera-lidar-fusion"><img src="assets/fusion.gif" alt="A cyclist followed by a camera and a lidar, while the lidar is switched off" width="100%"></a>
       <h4><a href="https://github.com/AliouneDiouf/camera-lidar-fusion">Camera and lidar fusion: keeps tracking when a sensor fails</a></h4>
       One extended Kalman filter per object, corrected in turn by a camera and a lidar, on real
@@ -89,6 +59,8 @@ human-in-the-loop — one of which is in daily service in a biology lab.
       1.40 m with the camera alone.<br>
       <code>EKF</code> <code>lidar</code> <code>YOLO11</code> <code>KITTI</code> <code>GPS / IMU</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/AliouneDiouf/multi-person-tracking"><img src="assets/tracking.gif" alt="People tracked in a street at night by a moving camera" width="100%"></a>
       <h4><a href="https://github.com/AliouneDiouf/multi-person-tracking">Multi-person tracking: people keep their number when hidden</a></h4>
@@ -97,11 +69,64 @@ human-in-the-loop — one of which is in daily service in a biology lab.
       same detections.<br>
       <code>Kalman</code> <code>Hungarian algorithm</code> <code>optical flow</code> <code>YOLO11</code> <code>MOT17</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/AliouneDiouf/drone-search-agent"><img src="assets/drone.gif" alt="Drone Search Agent following a person" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/drone-search-agent">Drone Search Agent — spot a person from the air, then follow them</a></h4>
+      A LangGraph agent turns a sentence into a mission: sweep a 40 m area, detect people,
+      project each detection onto the ground, follow the right one. Every limit — area,
+      duration, number of checks — is enforced by the code, not by the model.<br>
+      <code>LangGraph</code> <code>YOLO11</code> <code>Kalman</code> <code>PX4 / ROS 2</code> <code>Docker</code>
+    </td>
   </tr>
 </table>
 <p align="right"><sub>Footage: <a href="https://www.cvlibs.net/datasets/kitti/">KITTI</a> and <a href="https://motchallenge.net/data/MOT17/">MOT17</a>, CC BY-NC-SA 3.0</sub></p>
 
-## 🔬 Projects
+
+---
+
+## 🔬 Vision systems in production
+
+### EggSight, my vision model driven by an agent
+
+<table>
+  <tr>
+    <td width="58%">
+      <a href="https://github.com/AliouneDiouf/eggsight"><img src="https://raw.githubusercontent.com/AliouneDiouf/eggsight/main/docs/media/demo.gif" alt="EggSight analysing a batch of zebrafish eggs" width="100%"></a>
+    </td>
+    <td width="42%">
+      My YOLO11 model connected to a <b>LangGraph</b> agent that counts live and dead
+      zebrafish eggs, batch by batch.<br><br>
+      ⚡ A batch analysed in <b>under 15 s</b> instead of 20–30 min by hand<br>
+      🙋 Pauses for <b>human review</b> of the doubtful images only<br>
+      📈 History and comparisons between batches in <b>under 10 s</b><br>
+      🧪 <b>Used every day by the IBPS zebrafish facility, Sorbonne University</b><br><br>
+      <code>LangGraph</code> <code>YOLO11</code> <code>Streamlit</code> <code>SQLite</code><br>
+      <b><a href="https://github.com/AliouneDiouf/eggsight">→ See the project</a></b>
+    </td>
+  </tr>
+</table>
+
+### AQUANT, an instrument I took to market
+
+<table>
+  <tr>
+    <td width="58%">
+      <a href="https://github.com/AliouneDiouf/aquant-rotifer-counter"><img src="https://raw.githubusercontent.com/AliouneDiouf/aquant-rotifer-counter/main/media/demo_aquant.gif" alt="AQUANT counting rotifers" width="100%"></a>
+    </td>
+    <td width="42%">
+      A benchtop instrument that replaces manual microscope counting of rotifers, the live
+      feed of zebrafish larvae.<br><br>
+      📷 Motorised scan with autofocus<br>
+      🧠 RF-DETR / YOLOX, <b>int8</b>, ONNX Runtime on <b>Raspberry Pi 5</b><br>
+      🎯 Egg-bearing vs non-egg-bearing, <b>97.6 % mAP</b><br>
+      📊 Concentration, tank total and history in an offline touch app<br><br>
+      Commercialised by <a href="https://www.planktovie.biz/shop/aquant">Planktovie</a>.<br>
+      <b><a href="https://github.com/AliouneDiouf/aquant-rotifer-counter">→ See the project</a></b>
+    </td>
+  </tr>
+</table>
+
+### Other systems I designed and shipped
 
 <table>
   <tr>
@@ -122,11 +147,11 @@ human-in-the-loop — one of which is in daily service in a biology lab.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AliouneDiouf/ask-the-docs"><img src="assets/askthedocs.gif" alt="AskTheDocs" width="100%"></a>
-      <h4><a href="https://github.com/AliouneDiouf/ask-the-docs">AskTheDocs — chat with any documentation</a></h4>
-      An agent that indexes a documentation site from its <code>llms.txt</code> and answers with
-      cited sources. Tested live on the LangChain and Stripe docs.<br>
-      <code>LangChain</code> <code>RAG</code> <code>Pinecone</code> <code>OpenAI</code> <code>Streamlit</code>
+      <a href="https://github.com/AliouneDiouf/Zebrametrique"><img src="assets/zebrametrics.gif" alt="Zebrametrics measuring a zebrafish" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/Zebrametrique">Zebrametrics — weigh and measure a fish in one key press</a></h4>
+      One key press records the weight and the image together; the software finds the body and
+      the fins, measures lengths and areas, and saves everything against the fish's ID.<br>
+      <code>RF-DETR</code> <code>SAM 2</code> <code>HX711</code> <code>PyQt5</code> <code>Arduino</code>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/AliouneDiouf/MyoCoach"><img src="assets/myocoach.gif" alt="MyoCoach" width="100%"></a>
@@ -136,38 +161,49 @@ human-in-the-loop — one of which is in daily service in a biology lab.
       <code>EMG</code> <code>Arduino</code> <code>Raspberry Pi</code> <code>Flask</code>
     </td>
   </tr>
+</table>
+
+
+---
+
+## 🤖 Agentic AI
+
+Building LLM agents end to end: tool use, retrieval, guardrails, evaluation and deployment.
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/AliouneDiouf/drone-search-agent"><img src="assets/drone.gif" alt="Drone Search Agent following a person" width="100%"></a>
-      <h4><a href="https://github.com/AliouneDiouf/drone-search-agent">Drone Search Agent — spot a person from the air, then follow them</a></h4>
-      A LangGraph agent turns a sentence into a mission: sweep a 40 m area, detect people,
-      project each detection onto the ground, follow the right one. Every limit — area,
-      duration, number of checks — is enforced by the code, not by the model.<br>
-      <code>LangGraph</code> <code>YOLO11</code> <code>Kalman</code> <code>PX4 / ROS 2</code> <code>Docker</code>
+      <a href="https://github.com/AliouneDiouf/ask-the-docs"><img src="assets/askthedocs.gif" alt="AskTheDocs" width="100%"></a>
+      <h4><a href="https://github.com/AliouneDiouf/ask-the-docs">AskTheDocs — chat with any documentation</a></h4>
+      An agent that indexes a documentation site from its <code>llms.txt</code> and answers with
+      cited sources. Tested live on the LangChain and Stripe docs.<br>
+      <code>LangChain</code> <code>RAG</code> <code>Pinecone</code> <code>OpenAI</code> <code>Streamlit</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/AliouneDiouf/Zebrametrique"><img src="assets/zebrametrics.gif" alt="Zebrametrics measuring a zebrafish" width="100%"></a>
-      <h4><a href="https://github.com/AliouneDiouf/Zebrametrique">Zebrametrics — weigh and measure a fish in one key press</a></h4>
-      One key press records the weight and the image together; the software finds the body and
-      the fins, measures lengths and areas, and saves everything against the fish's ID.<br>
-      <code>RF-DETR</code> <code>SAM 2</code> <code>HX711</code> <code>PyQt5</code> <code>Arduino</code>
+      <h4>What I look for in an agent</h4>
+      An agent is only useful when its limits live in the code rather than in the prompt, when it
+      asks instead of guessing, and when its answers can be scored. Every project below is built
+      that way, and each one states the number it was measured on.<br><br>
+      <code>LangGraph</code> <code>OpenAI Agents SDK</code> <code>CrewAI</code> <code>MCP</code> <code>RAG</code> <code>LLM as a judge</code>
     </td>
   </tr>
 </table>
 
-## 🤖 Now: agentic AI
-
-Building LLM agents end to end — tool use, retrieval, guardrails, evaluation and deployment.
-
 | Project | Highlight |
 |---|---|
 | [EggSight](https://github.com/AliouneDiouf/eggsight) | LangGraph workflow with `interrupt()` for operator review, checkpointer, SQLite history, history tools |
+| [Home Robot Agent](https://github.com/AliouneDiouf/home-robot-agent) | Turns a goal in plain words into navigation on a semantic map, and asks which object you mean instead of guessing |
 | [Drone Search Agent](https://github.com/AliouneDiouf/drone-search-agent) | Seven-node LangGraph with loops, Pydantic structured outputs, hard limits enforced in code, operator asked when a photo is unclear |
 | [AskTheDocs](https://github.com/AliouneDiouf/ask-the-docs) | Agent + retrieval tool, one namespace per site, prompt-injection guard |
 | [Civic Exam Assistant](https://github.com/AliouneDiouf/agentic-ai-learning/tree/main/projects/civic-exam-assistant) | **85.6 %** accuracy on 167 held-out exam questions, LLM-as-a-judge evaluation |
 | [AI Act RAG](https://github.com/AliouneDiouf/agentic-ai-learning/tree/main/projects/ai-act-rag) | Questions on the EU AI Act answered with the page numbers they come from |
 | [Digital Twin](https://github.com/AliouneDiouf/digital-twin) | Agent that answers recruiters in my name, with tool calling and notifications |
 | [agentic-ai-learning](https://github.com/AliouneDiouf/agentic-ai-learning) | Courses, labs and progress: OpenAI Agents SDK, LangGraph, CrewAI, MCP |
+
+Also here: [ZebAppDetect](https://github.com/AliouneDiouf/zebappdetect), an earlier web app that
+reads the development stage of an embryo from a photo, and
+[my portfolio site](https://github.com/AliouneDiouf/aliounediouf.github.io), where every project
+is shown in video.
 
 ## 🛠️ Tech
 
@@ -182,6 +218,8 @@ Building LLM agents end to end — tool use, retrieval, guardrails, evaluation a
 <p>
   <img src="https://img.shields.io/badge/RF--DETR-1F2937?style=flat-square" alt="RF-DETR">
   <img src="https://img.shields.io/badge/YOLOX%20%C2%B7%20YOLOv8%2Fv11-111F68?style=flat-square" alt="YOLO">
+  <img src="https://img.shields.io/badge/YOLOE%20open--vocabulary-111F68?style=flat-square" alt="YOLOE open-vocabulary">
+  <img src="https://img.shields.io/badge/SAM%202-111F68?style=flat-square" alt="SAM 2">
   <img src="https://img.shields.io/badge/int8%20quantisation-0F766E?style=flat-square" alt="int8 quantisation">
   <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logo=roboflow&logoColor=white" alt="Roboflow">
 </p>

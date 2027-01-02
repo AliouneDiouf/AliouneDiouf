@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Alioune Badara Diouf — Computer Vision, Embedded AI and Agentic AI">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Alioune Badara Diouf — Perception, Robotics, Computer Vision and Agentic AI">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#0b1b33"/>
@@ -28,8 +28,8 @@
 
   <!-- Texte -->
   <text x="60" y="112" class="name">Alioune Badara Diouf</text>
-  <text x="60" y="152" class="role">R&amp;D Engineer · Computer Vision · Embedded AI · Agentic AI</text>
-  <text x="60" y="186" class="meta">PhD in Robotics. ISIR, AI Engineer at Sorbonne University · Paris</text>
+  <text x="60" y="152" class="role">R&amp;D Engineer · Perception · Robotics · Vision · Agentic AI</text>
+  <text x="60" y="186" class="meta">PhD in Robotics · Perception and autonomous systems · Paris</text>
 
   <g transform="translate(60 214)">
     <rect width="168" height="32" rx="16" fill="#ffffff" fill-opacity="0.08" stroke="#7dd3fc" stroke-opacity="0.5"/>
